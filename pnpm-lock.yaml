@@ -1156,8 +1156,8 @@ packages:
       typescript:
         optional: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   css-blank-pseudo@8.0.2:
@@ -1458,6 +1458,7 @@ packages:
   image-size@0.5.5:
     resolution: {integrity: sha512-6TDAlDPZxUFCv+fuOkIoXT/V/f3Qbq8e37p+YOiYrUv3v9cc3/6x78VdfPgFVaB9dZYeLUfKgHRebpkm/oP2VQ==}
     engines: {node: '>=0.10.0'}
+    deprecated: Please migrate to image-size@2.x
     hasBin: true
 
   import-fresh@3.3.1:
@@ -3377,7 +3378,7 @@ snapshots:
     optionalDependencies:
       typescript: 7.0.2
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3506,7 +3507,7 @@ snapshots:
   extension-create@4.1.5(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       axios: 1.20.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       fflate: 0.8.3
       go-git-it: 5.1.7
       pintor: 0.3.0
@@ -3573,7 +3574,7 @@ snapshots:
 
   extension-install@4.1.5:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       pintor: 0.3.0
 
   extension@4.1.5(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(svelte@5.56.10)(typescript@7.0.2)(webpack@5.109.2(lightningcss@1.33.0)(postcss@8.5.23)):
@@ -3582,7 +3583,7 @@ snapshots:
       chrome-location2: 4.1.1
       chromium-location: 2.1.2
       commander: 15.0.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       edge-location: 2.3.1
       extension-create: 4.1.5(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       extension-develop: 4.1.5(svelte@5.56.10)(typescript@7.0.2)(webpack@5.109.2(lightningcss@1.33.0)(postcss@8.5.23))
